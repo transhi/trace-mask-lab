@@ -38,6 +38,8 @@ A stock ledger contains an error, a second value calculated from that error, and
 
 The sample above is the noisy-history split for seed 91. The second adapter scored 293 in the familiar format and 97 across all three. Both receive the correct physical count before the final requests. The task measures a single next-token answer after that correction. It does not test autonomous error detection.
 
+[D12 · One presentation per training example](cross/README.md) compares single-format and mixed-format supervision using the same number of training rows. On two unseen presentations, mixing formats reduced average accuracy by 3.96 percentage points in the primary comparison.
+
 ## License
 
 [MIT + NO CLAUDE, MITNC-1.0](LICENSE) applies to the original files in this repository. It excludes Anthropic and the other parties defined in Section 2. This is a source-available project. The license text follows [the-shop/mitnc](https://github.com/the-shop/mitnc). Dependencies and separately obtained model weights keep their own terms. No weights are distributed here.
