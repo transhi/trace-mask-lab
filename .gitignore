@@ -1,0 +1,22 @@
+# Local environments, runs and weights
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+trial/
+replay-kit/
+replay-trial/
+cross-kit/
+cross-trial/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.jsonl
+*-rescore.json
+/data.json
+/summary.json
+/model/
+/models/
+.DS_Store
