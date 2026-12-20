@@ -1,5 +1,9 @@
 # Reproducing the stock ledger experiments
 
+[中文](EXPERIMENTS.zh-CN.md) · [Home](README.md)
+
+We tested two decisions. Is it worth marking every label that inherits an earlier error? On this task the extra masking did not pay off. Is a familiar template enough for acceptance testing? The paired tests below show how many cases a single template missed.
+
 The generator creates synthetic single-item ledgers. It supplies inputs, answers and known locations of injected errors. The small integer state space makes independent answer checking cheap. No original business records or model weights are included.
 
 ## D10 · Which targets should contribute to the loss?

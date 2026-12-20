@@ -20,3 +20,12 @@ cross-trial/
 /model/
 /models/
 .DS_Store
+# The public replay contains only recoded predictions.
+!/trust/replay/original.jsonl
+!/trust/replay/crossed.jsonl
+/trust/test.csv
+/trust/run-original/
+/trust/run-crossed/
+/trust/replay-new/
+/trust/examples-out/
+/review.json

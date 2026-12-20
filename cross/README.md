@@ -1,5 +1,9 @@
 # D12 · Training with one presentation per example
 
+[中文](README.zh-CN.md) · [Home](../README.md)
+
+We kept the single format for this ledger task. With 480 examples and one presentation per example, splitting the data across three templates cost 3.96 percentage points on two unseen formats.
+
 Does varying the input presentation across different examples help on two unseen formats, without presenting any example more often?
 
 | Prefix | Training data |
